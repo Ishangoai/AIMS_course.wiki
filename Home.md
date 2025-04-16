@@ -1,15 +1,18 @@
 Welcome to the AIMS_course wiki!
 
-- Fork the project into your own github space
-- add the Github Actions Secrets:
-`GCP_PROJECT_NAME` = aims-course
-`PROJECT_NUMBER` = 186773437176
+- Fork the project into your own github space and open the project in codespaces by pressing the *`,`* key
+- copy the directory src/students/example to src/students/<your-github-username> eg.
+`$ cp -rf src/students/example/ src/students/vincent-aduuna`
 
-- add the labels `tf:apply` & `tf_plan` 
+**_NB: use a directory name that matches your github name_**
 
-- request to be added to the GCP project as contributor oliver@ishango.ai
-- install gcloud cli and run `$ gcloud auth login` and follow the instructions
-- run the command `$ cd opentofu && source cloud_config.sh`
+- commit your code and Push
+```
+$ git add .
+$ git commit -m "initial commit student branch"
+$ git push origin development
+```
 
-- 
+- then on github Ishangoai/AIMS-course raise a New Pull Ruquest. Make sure the destinatation is Ishangoai/AIMS_course student-submissions as seen in below
 
+<img width="1164" alt="Screenshot 2025-04-16 at 05 36 04" src="https://github.com/user-attachments/assets/91125683-3a68-4655-afef-6769b8df3fe2" />
