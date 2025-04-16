@@ -1,18 +1,18 @@
 Welcome to the AIMS_course wiki!
 
-- Fork the project into your own github space and open the project in codespaces by pressing the *`,`* key
-- copy the directory src/students/example to src/students/<your-github-username> eg.
-`$ cp -rf src/students/example/ src/students/vincent-aduuna`
+1. Fork the repo to your GitHub account. Press the **`,`** key to open it in Codespaces.
+2. Copy the `example` folder and rename it to your GitHub username: 🔔 **_Make sure the folder name matches your GitHub username exactly!_**
+```
+$ cp -rf src/students/example/ src/students/$GITHUB_USER
+```
 
-**_NB: use a directory name that matches your github name_**
-
-- commit your code and Push
+3. commit your code and Push
 ```
 $ git add .
 $ git commit -m "initial commit student branch"
 $ git push origin development
 ```
 
-- then on github Ishangoai/AIMS-course raise a New Pull Ruquest. Make sure the destinatation is Ishangoai/AIMS_course student-submissions as seen in below
+4. then go on to github [Ishangoai/AIMS-course](https://github.com/Ishangoai/AIMS_course/pulls) and raise a New Pull Ruquest. 🔔 Make sure the destination is `Ishangoai/AIMS_course:development` as seen below
+<img width="1164" alt="Screenshot 2025-04-16 at 19 44 34" src="https://github.com/user-attachments/assets/96e3505a-a41c-4fcb-aa4a-0e7ca213ddfe" />
 
-<img width="1164" alt="Screenshot 2025-04-16 at 05 36 04" src="https://github.com/user-attachments/assets/91125683-3a68-4655-afef-6769b8df3fe2" />
