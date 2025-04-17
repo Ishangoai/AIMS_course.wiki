@@ -1,7 +1,7 @@
 Welcome to the AIMS_course wiki!
 
 1. Fork the repo to your GitHub account. Press the **`,`** key to open it in Codespaces.
-2. Copy the `/src/example` folder and rename it to your GitHub username: 🔔 **_Make sure the folder name matches your GitHub username exactly!_**
+2. Copy the `/src/students/example` folder and rename it to your GitHub username: 🔔 **_Make sure the folder name matches your GitHub username exactly!_**
 ```
 $ cp -rf src/students/example/ src/students/$GITHUB_USER
 ```
