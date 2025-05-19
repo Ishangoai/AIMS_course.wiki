@@ -1,7 +1,7 @@
 MLflow
 Set the api key in your environment by creating this file
 
-$ echo "url: https://cds.climate.copernicus.eu/api\nkey: {KEY}" > ~/.cdsapirc
+$ echo "url: https://cds.climate.copernicus.eu/api\nkey: {CDS_API_KEY}" > ~/.cdsapirc
 
 Then run the app by:
 
