@@ -9,6 +9,6 @@ $dagster dev
 
 In a separate terminal run:
 
-$ mlflow ui
+$ mlflow ui --backend-store-uri sqlite:///mlflow_local_tracking.db
 
 Then click navigate to the ui links.
