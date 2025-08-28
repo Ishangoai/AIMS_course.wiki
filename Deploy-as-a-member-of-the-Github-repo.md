@@ -13,14 +13,14 @@ cp -rf src/students/example/ src/students/$GITHUB_USER
 ```
 
 4. Commit and Push Your Changes\
-Add the new folder to the staging area, commit your changes, and push directly to the development branch. Since you have push access, a separate branch isn't strictly necessary for this step, but it is good practice.
+Add the new folder to the staging area, commit your changes. Then push your branch with its changes to GitHub. When you push, feature_branch_$GITHUB_USER will be created on GitHub. 
 
 
 ```bash
 git add .
 git commit -m "initial commit student folder"
-git push origin $GITHUB_USER
+git push origin feature_branch_$GITHUB_USER
 ```
 
 5. Open a Pull Request\
-Go to the GitHub page for Ishangoai/AIMS-course and create a New Pull Request. Ensure the base branch is development and the compare branch is your new student branch.
+Go to the GitHub page for Ishangoai/AIMS-course and create a New Pull Request. Ensure the base branch is development and the compare branch is your new feature branch.
