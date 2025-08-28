@@ -12,7 +12,7 @@ git checkout -b feature_branch_$GITHUB_USER
 cp -rf src/students/example/ src/students/$GITHUB_USER
 ```
 
-4. Commit and Push Your Changes\ 
+4. Commit and Push Your Changes\
 Add the new folder to the staging area, commit your changes, and push directly to the development branch. Since you have push access, a separate branch isn't strictly necessary for this step, but it is good practice.
 
 
