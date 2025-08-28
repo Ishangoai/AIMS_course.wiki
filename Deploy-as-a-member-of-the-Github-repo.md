@@ -8,7 +8,7 @@ Once the Codespace has loaded, copy the example folder and rename it with your G
 
 
 ```bash
-git checkout -b $GITHUB_USER
+git checkout -b feature_branch_$GITHUB_USER
 cp -rf src/students/example/ src/students/$GITHUB_USER
 ```
 
