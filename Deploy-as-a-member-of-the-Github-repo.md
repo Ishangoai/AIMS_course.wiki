@@ -1,6 +1,6 @@
 1. Add your github username to this sheet - https://docs.google.com/spreadsheets/d/1UUDgB_7yZ8pkJs3lWnTBH4bVJNuNGQYCoSuiudQ62Oo/edit?usp=sharing. Your teaching assistants will add you as contributors to the repo.
 
-2. Open in Codespaces\\
+2. Open in Codespaces
 Press the `,` key on the repository's GitHub page to open it in a new Codespace. This will automatically set up your development environment.
 
 3. Add Your Student Folder 
