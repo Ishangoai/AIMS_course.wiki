@@ -8,6 +8,7 @@ Once the Codespace has loaded, copy the example folder and rename it with your G
 
 
 ```bash
+git checkout -b $GITHUB_USER
 cp -rf src/students/example/ src/students/$GITHUB_USER
 ```
 
@@ -18,7 +19,7 @@ Add the new folder to the staging area, commit your changes, and push directly t
 ```bash
 git add .
 git commit -m "initial commit student folder"
-git push origin development
+git push origin $GITHUB_USER
 ```
 
 4. Open a Pull Request 
