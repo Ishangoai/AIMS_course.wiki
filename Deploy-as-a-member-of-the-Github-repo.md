@@ -4,7 +4,7 @@
 Press the `,` key on the repository's GitHub page to open it in a new Codespace. This will automatically set up your development environment. Use the lowest compute specifications to save cost. 
 
 3. Add Your Student Folder\
-Once the Codespace has loaded, create a new feature branch from the `development` branch. Then copy the example folder and rename it with your GitHub handle. 🔔 Make sure the folder name matches your GitHub handle exactly!
+We follow the [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow) branching strategy in this course. Once the Codespace has loaded, create a new feature branch from the `development` branch. Then copy the example folder and rename it with your GitHub handle. 🔔 Make sure the folder name matches your GitHub handle exactly!
 
 ```bash
 git checkout -b feature_branch_$GITHUB_USER
