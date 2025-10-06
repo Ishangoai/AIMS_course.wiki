@@ -30,3 +30,5 @@ Go to the GitHub page for Ishangoai/AIMS-course and create a New Pull Request. E
 7. If they pass, merge your PR. If they fail, co back to the code and fix the code errors.
 
 8. After merging, delete your feature branch from GitHub.
+
+9. Your application will deploy to GCP. Navigate to the URL: https://aims-course-service-{GITHUB_USER}-186773437176.europe-west2.run.app
