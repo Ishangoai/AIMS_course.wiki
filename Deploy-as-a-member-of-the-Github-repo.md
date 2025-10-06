@@ -1,4 +1,4 @@
-1. Add your github First Name, Surname, github handle, and AIMS email address to [this](https://docs.google.com/spreadsheets/d/1UUDgB_7yZ8pkJs3lWnTBH4bVJNuNGQYCoSuiudQ62Oo/edit?usp=sharing) sheet. Your teaching assistants will add you as contributors to the repo.
+1. Add your github First Name, Surname, github handle, and AIMS email address to [this](https://docs.google.com/spreadsheets/d/12SHWM6LkR46cz4I3X5enuOS6ct5yZptjX2oHy04kXUk/edit?usp=sharing) sheet. Your teaching assistants will add you as contributors to the repo.
 
 2. Open in Codespaces\
 Press the `,` key on the repository's GitHub page to open it in a new Codespace. This will automatically set up your development environment. Use the lowest compute specifications to save cost. 
