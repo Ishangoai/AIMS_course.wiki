@@ -21,6 +21,8 @@ source .venv/bin/activate
 
 5.  Copy the contents of https://drive.google.com/drive/folders/1Cl8Cdw6-O_hJr38Ky3iWiYA564nUWKcB?usp=sharing[this .env file] into a new file named `.env` in your project root and update the necessary variables, such as `GITHUB_USER` with your GitHub username, GOOGLE_API_KEY etc.
 
+*Don't forget to save the `.env` File*
+
 6. Run this command just once to enable your dev container read your .env always
 ```bash
 echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
