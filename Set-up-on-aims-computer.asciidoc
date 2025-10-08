@@ -24,9 +24,13 @@ source .venv/bin/activate
 6. Run this command just once to enable your dev container read your .env always
 ```bash
 echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
-echo 'source /srv/local/guest/Desktop/AIMS_course/.venv/bin/activate >> ~/.bashrc'
 ```
 
-Thats it!!!
+
+### Whenever you launch VS codium terminal, don't forget to activate your venv
+
+```bash
+source .venv/bin/activate
+```
 
 
