@@ -5,6 +5,7 @@ cd ~/Desktop
 git clone https://github.com/ishangoai/AIMS_course.git
 cd AIMS_course
 source /usr/local/lib/python3.11/aims/bin/activate
+uv sync
 ```
 
 2. Launch codium
@@ -16,14 +17,14 @@ codium .
 4. activate venv
 ```bash
 source .venv/bin/activate
-uv sync
 ```
 
-5.  Copy the contents of [this env file](https://drive.google.com/drive/folders/1Cl8Cdw6-O_hJr38Ky3iWiYA564nUWKcB?usp=sharing) into a `.env` file in your project root and update the necessary variables, such as `GITHUB_USER` with your GitHub username, GOOGLE_API_KEY etc.
+5.  Copy the contents of https://drive.google.com/drive/folders/1Cl8Cdw6-O_hJr38Ky3iWiYA564nUWKcB?usp=sharing[this .env file] into a new file named `.env` in your project root and update the necessary variables, such as `GITHUB_USER` with your GitHub username, GOOGLE_API_KEY etc.
 
 6. Run this command just once to enable your dev container read your .env always
 ```bash
-$ echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
+echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
+echo 'source /srv/local/guest/Desktop/AIMS_course/.venv/bin/activate >> ~/.bashrc'
 ```
 
 Thats it!!!
