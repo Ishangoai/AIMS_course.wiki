@@ -13,7 +13,7 @@ Be sure to Launch the applications after installation
 ```
 2. To Clone the aims-course repository, paste this link and press Enter `https://github.com/Ishangoai/AIMS_course.git`
 
-3. Copy the contents of [this file](https://drive.google.com/file/d/1geB7jcvkGiqSDFRxvXYpkPDaseQREWVC/view) into a `.env` file in your project root and update the necessary variables, such as `GITHUB_USER` with your GitHub username.
+3. Copy the contents of [this env file](https://drive.google.com/drive/folders/1Cl8Cdw6-O_hJr38Ky3iWiYA564nUWKcB?usp=sharing) into a `.env` file in your project root and update the necessary variables, such as `GITHUB_USER` with your GitHub username.
 
 4. Run this command just once to enable your dev container read your .env always
 ```bash
