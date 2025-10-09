@@ -33,7 +33,7 @@ echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
 source .venv/bin/activate
 ```
 
-## To run the fast api app:
+## To run the app locally in your browser (for testing before deploying to GCP):
 ```bash
 cd src/students/$GITHUB_USER
 uv run uvicorn "api.main:app" --reload --port 8080
