@@ -36,6 +36,6 @@ source .venv/bin/activate
 ## To run the app locally in your browser (for testing before deploying to GCP):
 ```bash
 cd src/students/$GITHUB_USER
-uv run uvicorn "api.main:app" --reload --port 8080
+uvicorn "api.main:app" --reload --port 8080
 ```
 
