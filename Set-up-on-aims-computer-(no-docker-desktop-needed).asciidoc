@@ -33,4 +33,9 @@ echo 'export $(grep -v "^#" .env | xargs)' >> ~/.bashrc && source ~/.bashrc
 source .venv/bin/activate
 ```
 
+## To run the fast api app:
+```bash
+cd src/students/$GITHUB_USER
+fastapi dev api/main.py
+```
 
